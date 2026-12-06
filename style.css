@@ -1,32 +1,39 @@
-/* Reset and Base Styles */
+/* 1. Global Reset & Variables */
+:root {
+  --primary-color: #2563eb;
+  --dark-bg: #1e293b;
+  --light-bg: #f8fafc;
+  --text-main: #334155;
+  --white: #ffffff;
+}
+
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
-  color: #333;
-  background-color: #f9fafb;
+  color: var(--text-main);
+  background-color: var(--light-bg);
   display: flex;
   flex-direction: column;
-  min-height: 100vh; /* Keeps footer at the bottom */
+  min-height: 100vh;
 }
 
-/* Functional Navigation Bar */
+/* 2. Functional Navbar Styling */
 header {
-  background-color: #1f2937;
-  color: #ffffff;
+  background-color: var(--dark-bg);
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
 .navbar {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 1rem 1.5rem;
   display: flex;
@@ -35,9 +42,9 @@ header {
 }
 
 .logo {
-  font-size: 1.4rem;
+  color: var(--white);
+  font-size: 1.5rem;
   font-weight: 700;
-  color: #ffffff;
   text-decoration: none;
 }
 
@@ -48,148 +55,105 @@ header {
 }
 
 .nav-links a {
-  color: #d1d5db;
+  color: #cbd5e1;
   text-decoration: none;
   font-weight: 500;
-  padding: 0.4rem 0.6rem;
+  padding: 0.5rem 0.75rem;
   border-radius: 4px;
-  transition: color 0.2s, background-color 0.2s;
+  transition: background-color 0.2s, color 0.2s;
 }
 
-.nav-links a:hover {
-  color: #ffffff;
-  background-color: #374151;
-}
-
-/* Highlights the current page */
+/* Hover and Active Page States */
+.nav-links a:hover,
 .nav-links a.active {
-  color: #ffffff;
-  background-color: #2563eb;
+  background-color: var(--primary-color);
+  color: var(--white);
 }
 
-/* Main Content Area */
+/* 3. Main Content & Footer Layout */
 main {
-  flex: 1;
-  max-width: 1000px;
+  max-width: 1100px;
   width: 100%;
   margin: 2.5rem auto;
   padding: 0 1.5rem;
+  flex: 1; /* Pushes footer to bottom */
 }
 
-.hero {
-  background: #ffffff;
-  padding: 3rem 2rem;
-  border-radius: 8px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-  text-align: center;
-}
-
-.hero h1 {
-  font-size: 2.5rem;
+h1 {
+  font-size: 2.25rem;
+  color: var(--dark-bg);
   margin-bottom: 1rem;
-  color: #111827;
-}
-
-.hero p {
-  font-size: 1.15rem;
-  color: #4b5563;
-  max-width: 650px;
-  margin: 0 auto 1.5rem;
-}
-
-.card {
-  background: #ffffff;
-  padding: 2rem;
-  border-radius: 8px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-  margin-bottom: 1.5rem;
-}
-
-h1, h2 {
-  color: #111827;
-  margin-bottom: 0.75rem;
 }
 
 p {
   margin-bottom: 1rem;
 }
 
-/* Buttons */
-.btn {
-  display: inline-block;
-  background-color: #2563eb;
-  color: #ffffff;
-  padding: 0.75rem 1.5rem;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: 600;
-  border: none;
-  cursor: pointer;
-  font-size: 1rem;
-  transition: background-color 0.2s;
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
 }
 
-.btn:hover {
-  background-color: #1d4ed8;
+.card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
-/* Contact Form Styling */
-.contact-form {
+ol li::marker {
+  content: counter(list-item) " ";
+}
+
+/* Form Styling (for Contact Page) */
+form {
   display: flex;
   flex-direction: column;
   gap: 1rem;
   max-width: 500px;
-  margin-top: 1.5rem;
 }
 
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-}
-
-.form-group label {
-  font-weight: 600;
-  font-size: 0.95rem;
-}
-
-.form-group input,
-.form-group textarea {
-  padding: 0.7rem;
-  border: 1px solid #d1d5db;
-  border-radius: 6px;
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
   font-family: inherit;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
   font-size: 1rem;
+  cursor: pointer;
 }
 
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: #2563eb;
+button:hover {
+  opacity: 0.9;
 }
 
-/* Footer */
 footer {
-  background-color: #1f2937;
-  color: #9ca3af;
+  background-color: var(--dark-bg);
+  color: #cbd5e1;
   text-align: center;
   padding: 1.5rem;
   margin-top: auto;
 }
 
-footer a {
-  color: #60a5fa;
-  text-decoration: none;
-}
-
-footer a:hover {
-  text-decoration: underline;
-}
-
-/* Responsive Mobile Menu Adjustment */
-@media (max-width: 600px) {
+/* 4. Mobile Responsiveness */
+@media (max-width: 650px) {
   .navbar {
     flex-direction: column;
     gap: 1rem;
+  }
+  
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
   }
 }
