@@ -3,188 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>STL John-S. | About Page</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 1rem;
-      color: #24292f;
-    }
-
-    /* Navbar Styling */
-    nav {
-      border-bottom: 1px solid #d0d7de;
-      padding-bottom: 0.75rem;
-      margin-bottom: 2rem;
-    }
-
-    nav ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      gap: 1.5rem;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #57606a;
-      font-weight: 500;
-      padding-bottom: 0.5rem;
-    }
-
-    /* Styling the active page via aria-current */
-    nav a[aria-current="page"] {
-      color: #0969da;
-      font-weight: 700;
-      border-bottom: 2px solid #0969da;
-    }
-
-    /* Show/Hide Button Styling */
-    .toggle-btn {
-      background-color: #f6f8fa;
-      border: 1px solid #d0d7de;
-      border-radius: 6px;
-      padding: 0.5rem 1rem;
-      font-size: 0.95rem;
-      font-weight: 600;
-      cursor: pointer;
-      color: #24292f;
-    }
-
-    .toggle-btn:hover {
-      background-color: #f3f4f6;
-    }
-
-    /* Indented Numbered List Styling */
-    .indented-list {
-      margin-top: 1rem;
-      padding-left: 2.5rem; /* Indents the numbered list */
-    }
-
-    .indented-list li {
-      margin-bottom: 1rem;
-    }
-
-    /* Indents paragraph text inside each list item */
-    .indented-list li p {
-      margin: 0.25rem 0 0 1.25rem; 
-      color: #57606a;
-    }
-
-    /* Utility class to collapse content on page load */
-    .hidden {
-      display: none;
-    }
-  </style>
-</head>
-<body>
-
-  <!-- Accessible Navbar -->
-  <nav aria-label="Main Navigation">
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" aria-current="page">About</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <h1>About Page</h1>
-    
-    <!-- Show/Hide Button -->
-    <button 
-      type="button" 
-      id="toggleListBtn" 
-      class="toggle-btn" 
-      aria-expanded="false" 
-      aria-controls="stepList">
-      Show Steps
-    </button>
-
-    <!-- Collapsed Numbered List -->
-    <ol id="stepList" class="indented-list hidden">
-      <li>
-        <strong>Clone the repository</strong>
-        <p>Download the project files to your local machine using Git or GitHub Desktop.</p>
-      </li>
-      <li>
-        <strong>Edit the HTML file</strong>
-        <p>Customize the navigation links and list items to match your repository structure.</p>
-      </li>
-      <li>
-        <strong>Push to GitHub</strong>
-        <p>Commit your changes to the main branch to trigger an automatic GitHub Pages build.</p>
-      </li>
-    </ol>
-  </main>
-
-  <script>
-    const toggleBtn = document.getElementById('toggleListBtn');
-    const stepList = document.getElementById('stepList');
-
-    toggleBtn.addEventListener('click', () => {
-      // Check current state
-      const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
-      
-      // Toggle visibility and ARIA attributes
-      toggleBtn.setAttribute('aria-expanded', !isExpanded);
-      stepList.classList.toggle('hidden');
-      
-      // Update button label
-      toggleBtn.textContent = isExpanded ? 'Show Steps' : 'Hide Steps';
-    });
-  </script>
-
-</body>
-</html>
-
-
-
-<!-- DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Page | John-1710</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="navbar-placeholder"></div>
 
-  <header>
-    <nav class="navbar">
-      <a href="index.html" class="logo">John-1710</a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" class="active" aria-current="page">About</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="card">
-      <h1>About Me | Page</h1>
-      <p>Welcome to my personal corner of the web. I specialize in front-end development, responsive design, and crafting straightforward solutions to complex problems.</p>
-      <p>When I am not writing code, you can find me hiking, reading sci-fi novels, or experimenting with coffee brewing methods.</p>
-    </section>
-
-    <section class="card">
-      <h2>Skills &amp; Focus</h2>
-      <p>HTML5, Semantic Markup, CSS3 Grid &amp; Flexbox, Responsive Web Design, and Web Accessibility.</p>
-    </section>
+  <main class="container">
+    <h1>About Me</h1>
+    <p class="subtitle">Web developer, writer, and open-source enthusiast.</p>
+    <div class="card">
+      <p>Welcome to my personal blog! I build fast, accessible websites using modern web standards. This space is dedicated to sharing tutorials, coding tips, and lessons learned along the way.</p>
+    </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 John-1710. All rights reserved. | <a href="mailto:hello@example.com">hello@example.com</a></p>
-  </footer>
-
+  <div id="footer-placeholder"></div>
+  <script src="script.js"></script>
 </body>
-</html -->
+</html>
