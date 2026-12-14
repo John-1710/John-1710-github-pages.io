@@ -3,43 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Page| John-1710</title>
+  <title>Contact | STL John-1710</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="navbar-placeholder"></div>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">STL John-S.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <main class="container">
-    <h2 class="section-title" style="text-align: center; border: none;">Get In Touch</h2>
-    
-    <div class="contact-wrapper">
-      <form action="#" method="POST">
-        <div class="form-group">
-          <label for="name">Full Name</label>
-          <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+  <main>
+    <section class="card">
+      <h1>Contact Me</h1>
+      <p>Have a question or want to work together? Send me a direct <a href="mailto:STL.JCompMan@://yahoo.com">E-Mail</a>
+         <p></p>
+         <p>Alternatively use the form below to open your email client.</p>
+      </p>
+
+      <form class="contact-form" action="mailto:cSTL.JCompMan@eyahoo.com" method="post" enctype="text/plain">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="Name" required placeholder="Your name">
         </div>
 
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+        <div>
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="Email" required placeholder="you@example.com">
         </div>
 
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" name="subject" placeholder="Project inquiry or feedback" required>
-        </div>
-
-        <div class="form-group">
+        <div>
           <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          <textarea id="message" name="Message" rows="5" required placeholder="Write your message here..."></textarea>
         </div>
 
-        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+        <button type="submit" class="btn">Send Email</button>
       </form>
-    </div>
+    </section>
   </main>
 
-  <div id="footer-placeholder"></div>
-  <script src="main.js"></script>
+
+  
+  <!-- main>
+    <h1>Get in Touch</h1>
+    <p>Have a question or want to work together or just talk? Send a message below.</p>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <p>Check back often for more Ipdates.</p>
+      <button type="submit">Send Message</button>
+      <p>Use your default e-mail to send me a message.</p>
+      <p>NOTE: messaging expenses may apply based on your carrier/ provider.</p>
+      <a href="mailto:SYL.JCompMan@yahoo.com">Email Me</a>
+    </form>
+</main -->
+
+  <footer>
+    <p>&copy; 2026 STL John-1710. All rights reserved.</p>
+  </footer>
 </body>
 </html>
